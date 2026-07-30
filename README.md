@@ -12,6 +12,7 @@ Building AI automation tools for real-world operations. Creator of the **jp-seri
 |---|---|---|
 | [jp-dates-mcp-server](https://github.com/h-kazuki-pixel/jp-dates-mcp-server) | 日本の祝日・和暦・日付情報をClaudeに提供するMCPサーバー。APIキー不要・完全オフライン | ✅ v1.0.0 |
 | [jp-business-days-mcp-server](https://github.com/h-kazuki-pixel/jp-business-days-mcp-server) | 営業日の加算・カウント・期限逆算。祝日と年末年始に対応 | ✅ v1.0.0 |
+| [metric-shift-mcp-server](https://github.com/h-kazuki-pixel/metric-shift-mcp-server) | 「先週から売上が落ちた。どこで?」に答える要因分解MCP。CSVを渡すと変化がどの属性組合せに集中しているかを特定 | 🔬 v0.1 |
 | [jp-onomatopoeia-mcp-server](https://github.com/h-kazuki-pixel/jp-onomatopoeia-mcp-server) | 日本語のオノマトペを「場面」から引くMCPサーバー。161語・語感の解説つき | ✅ v1.0.0 |
 | [booking-gap-mcp-server](https://github.com/h-kazuki-pixel/booking-gap-mcp-server) | 予約カレンダーの「売れない隙間時間」を定量化。稼働率では見えないデッドタイムを分離 | ✅ v1.0.0 |
 | [release-announcer-mcp](https://github.com/h-kazuki-pixel/release-announcer-mcp) | 公開リポジトリからリリース告知文と公開前チェックリストを生成。下書きのみ・自動投稿なし | ✅ v1.0.0 |
