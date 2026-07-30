@@ -11,10 +11,11 @@ Building AI automation tools for real-world operations. Creator of the **jp-seri
 | プロジェクト | 説明 | 状態 |
 |---|---|---|
 | [jp-dates-mcp-server](https://github.com/h-kazuki-pixel/jp-dates-mcp-server) | 日本の祝日・和暦・日付情報をClaudeに提供するMCPサーバー。APIキー不要・完全オフライン | ✅ v1.0.0 |
-| [release-announcer-mcp](https://github.com/h-kazuki-pixel/release-announcer-mcp) | 任意の公開GitHubリポジトリから、リリース告知文と公開前チェックリストを生成するMCPサーバー | ✅ v1.0.0 |
-| [jp-business-days-mcp-server](https://github.com/h-kazuki-pixel/jp-business-days-mcp-server) | 営業日の加減算・日数カウント・期限逆算を行うMCPサーバー。祝日・年末年始対応 | ✅ v1.0.0 |
-| [claude-mcp-doctor](https://github.com/h-kazuki-pixel/claude-mcp-doctor) | Claude DesktopのMCP設定を診断し、コピペできる解決コマンドを表示するCLI。`npx claude-mcp-doctor` | ✅ v1.0.0 |
-| [booking-gap-mcp-server](https://github.com/h-kazuki-pixel/booking-gap-mcp-server) | 予約カレンダーの空き時間を「売れる空き」と「構造的に売れないデッドタイム」に分解。転換時間と開始時刻の刻みまで考慮 | ✅ v1.0.0 |
+| [jp-business-days-mcp-server](https://github.com/h-kazuki-pixel/jp-business-days-mcp-server) | 営業日の加算・カウント・期限逆算。祝日と年末年始に対応 | ✅ v1.0.0 |
+| [jp-onomatopoeia-mcp-server](https://github.com/h-kazuki-pixel/jp-onomatopoeia-mcp-server) | 日本語のオノマトペを「場面」から引くMCPサーバー。161語・語感の解説つき | ✅ v1.0.0 |
+| [booking-gap-mcp-server](https://github.com/h-kazuki-pixel/booking-gap-mcp-server) | 予約カレンダーの「売れない隙間時間」を定量化。稼働率では見えないデッドタイムを分離 | ✅ v1.0.0 |
+| [release-announcer-mcp](https://github.com/h-kazuki-pixel/release-announcer-mcp) | 公開リポジトリからリリース告知文と公開前チェックリストを生成。下書きのみ・自動投稿なし | ✅ v1.0.0 |
+| [claude-mcp-doctor](https://github.com/h-kazuki-pixel/claude-mcp-doctor) | Claude Desktop の設定ファイル診断CLI。全角文字・BOM・末尾カンマ等を検出 | ✅ npm公開中 |
 
 *3日に1つのペースで新しいツールを公開しています → Follow して更新をチェック!*
 
