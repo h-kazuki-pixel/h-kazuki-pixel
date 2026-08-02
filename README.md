@@ -10,6 +10,7 @@ Building AI automation tools for real-world operations. Creator of the **jp-seri
 
 | プロジェクト | 説明 | 状態 |
 |---|---|---|
+| [layout-doctor-mcp](https://github.com/h-kazuki-pixel/layout-doctor-mcp) | HTMLをレンダリングしてレイアウトの破綻を検出するMCPサーバー。文字の重なり・はみ出し・切り捨てを座標で実測。ベースライン画像は不要 | 🔬 v0.1.0 |
 | [jp-dates-mcp-server](https://github.com/h-kazuki-pixel/jp-dates-mcp-server) | 日本の祝日・和暦・日付情報をClaudeに提供するMCPサーバー。APIキー不要・完全オフライン | ✅ v1.0.0 |
 | [jp-business-days-mcp-server](https://github.com/h-kazuki-pixel/jp-business-days-mcp-server) | 営業日の加算・カウント・期限逆算。祝日と年末年始に対応 | ✅ v1.0.0 |
 | [metric-shift-mcp-server](https://github.com/h-kazuki-pixel/metric-shift-mcp-server) | 「先週から売上が落ちた。どこで?」に答える要因分解MCP。CSVを渡すと変化がどの属性組合せに集中しているかを特定 | 🔬 v0.1 |
