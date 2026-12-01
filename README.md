@@ -5,7 +5,17 @@
 
 Building AI automation tools for real-world operations. Creator of the **jp-series** — MCP servers that make Claude fluent in Japanese dates, holidays, and business customs.
 
-## 🚀 Projects
+🌐 **サイト**: https://h-kazuki-pixel.github.io/ (作ったものの画面と経緯はこちら)
+
+## ⭐ Featured
+
+| プロジェクト | 説明 | 状態 |
+|---|---|---|
+| [hikitsugi](https://github.com/h-kazuki-pixel/hikitsugi) | 無人自習室の清掃の判断と、スタッフへの答えを Claude のエージェントに引き継ぐ仕組み。Built with Claude: Japan 2026 提出作品。実店舗で稼働中 | ✅ 稼働中 |
+| [watashi-no-gakkou-2050](https://github.com/h-kazuki-pixel/watashi-no-gakkou-2050) | 「2050年、わたしの学校は何人?」を全国の小学校区ごとに確かめる学習アプリ。アーバンデータチャレンジ2026 応募作品 | ✅ [公開中](https://h-kazuki-pixel.github.io/watashi-no-gakkou-2050/) |
+| [machi-no-ashi-karte](https://github.com/h-kazuki-pixel/machi-no-ashi-karte) | バスの時刻表が変わるとき、自分の移動に影響があるときだけ知らせるアプリ。公共交通オープンデータチャレンジ2026 向け | 🚧 開発中 |
+
+## 🧩 MCP Servers (jp-series ほか)
 
 | プロジェクト | 説明 | 状態 |
 |---|---|---|
@@ -18,14 +28,15 @@ Building AI automation tools for real-world operations. Creator of the **jp-seri
 | [release-announcer-mcp](https://github.com/h-kazuki-pixel/release-announcer-mcp) | リリース告知文一式と公開前チェックリストを生成 | ✅ v1.0.0 |
 | [claude-mcp-doctor](https://github.com/h-kazuki-pixel/claude-mcp-doctor) | Claude Desktop設定ファイルの診断CLI(npm公開) | ✅ v1.0.0 |
 
-全作品: 完全オフライン・APIキー不要・読み取り専用。CI(ubuntu/windows × Node 20/22)で検証済み。
+MCPサーバーはすべて: 完全オフライン・APIキー不要・読み取り専用。CI(ubuntu/windows × Node 20/22)で検証済み。
 
 ## 🛠 What I Do
 
 - **MCPサーバー開発**: Claude / AIエージェントの能力を拡張するツール群(TypeScript)
 - **業務自動化**: 予約管理・需要分析・運営レポートの自動化を実店舗で運用中
 - **省人化オペレーション設計**: 無人スペースの立ち上げ・運営ノウハウ
+- **オープンデータ活用**: 国や自治体の公開データを、使う人に届く形にするアプリ
 
 ## 📫 Contact
 
-お仕事のご相談・導入支援のご依頼は GitHub の Issue、または X([@h_kazuki_pixel](https://x.com/h_kazuki_pixel))のDMからお気軽にどうぞ。
+お仕事のご相談・導入支援のご依頼は、メール(h-kazuki@studysite-n.com)、X([@h_kazuki_pixel](https://x.com/h_kazuki_pixel))のDM、または GitHub の Issue からお気軽にどうぞ。
